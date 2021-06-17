@@ -12,4 +12,6 @@ app/src/css/components配下の全てのcssに型定義ファイルを生成す�
 
 cssの更新時には下記を実行する(実行していない場合、vscode上でエラーが発生する)
 
-> yarn buildcss
+```
+yarn buildcss
+```
